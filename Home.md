@@ -2,7 +2,9 @@ Welcome to the prog_for_students wiki!
 # バタフライエフェクト プログラミング教室wiki
 
 [放課後等デイサービス バタフライエフェクト](https://h-navi.jp/support_facility/facilities/158156)
-でプログラミングを教えています．その内容をここに記します．
+でプログラミングを教えています．
+
+その内容をここに記します．
 
 ## 学習の目的
 * MinecraftのModを作れるようになる
