@@ -33,6 +33,6 @@ Welcome to the prog_for_students wiki!
 
        教えるときに使ったスライドを以下に載せておきます
 
-　　　　[講義内容のスライド](http://)
+　　　　[講義内容のスライド](https://gitpitch.com/NJIMAMTO/prog_for_students/gitpitch01)
 
 
