@@ -1,2 +1,38 @@
 Welcome to the prog_for_students wiki!
 # バタフライエフェクト プログラミング教室wiki
+
+[放課後等デイサービス バタフライエフェクト](https://h-navi.jp/support_facility/facilities/158156)
+でプログラミングを教えています．その内容をここに記します．
+
+## 学習の目的
+* MinecraftのModを作れるようになる
+* ビジュアルプログラミングではなくテキスト形式(一般的な言語)でのプログラミングを学ぶ
+
+ことが目的です．
+
+## 学習の履歴
+毎週の学習内容を以下に記します．
+
+1. Mod制作環境を導入する
+
+    [Minecraft のMod開発環境を構築する](https://mcmodding.jp/modding/index.php/MOD%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E4%BD%9C%E3%82%8B)
+
+    上記に従い制作環境を導入する(前提条件:Minecraft Java版導入済み)
+
+    #### 実行環境
+    + Windows 10 64bit
+    + Minecraft ver 1.7.10
+    + Forge 1.7.10-10.13.4.1558
+
+
+2. Minecraft+pythonでプログラミングを学ぶ
+    + Minecraftで楽しく学べる pythonプログラミング
+
+    上記書籍から掻い摘んで統合開発環境の動かし方を学んでいきます
+    1. Minecraft上でPythonを動かすための準備
+
+       教えるときに使ったスライドを以下に載せておきます
+
+　　　　[講義内容のスライド](http://)
+
+
