@@ -47,5 +47,6 @@ Welcome to the prog_for_students wiki!
 
         printメソッドを使って文字や数字を出力する方法を学びます
 
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-03)
 
 
