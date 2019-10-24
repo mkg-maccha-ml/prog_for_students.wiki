@@ -35,16 +35,17 @@ Welcome to the prog_for_students wiki!
 
        教えるときに使ったスライドを以下に載せておきます
 
-　　　　[講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-01-183699453)
-    2. プログラミングの心得
+       [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-01-183699453)
 
-　　　　プログラミングを始めるうえで必要なことを載せておきます
+    1. プログラミングの心得
 
-    　　[講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-02-186203439)
+        プログラミングを始めるうえで必要なことを載せておきます
 
-    3. print文の操り方
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-02-186203439)
 
-　　　　printメソッドを使って文字や数字を出力する方法を学びます
+    1. printメソッドの操り方
+
+        printメソッドを使って文字や数字を出力する方法を学びます
 
 
 
