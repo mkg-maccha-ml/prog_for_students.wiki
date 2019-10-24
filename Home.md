@@ -44,5 +44,7 @@ Welcome to the prog_for_students wiki!
 
     3. print文の操り方
 
+　　　　printメソッドを使って文字や数字を出力する方法を学びます
+
 
 
