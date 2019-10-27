@@ -49,4 +49,11 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-03)
 
+    1. リストとタプル
+
+        一変数に複数のオブジェクトを割り当てる方法を学びます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-04-187382982)
+
+
 
