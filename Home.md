@@ -57,9 +57,9 @@ Welcome to the prog_for_students wiki!
 
     1. 長いプログラムを書く方法と条件分岐・繰り返し文
 
-        複数行のプログラムを書いて一度に実行する(インタラクティブシェルを使わずに
+        複数行のプログラムを書いて一度に実行する方法と
 
-        プログラムを実行する)方法と条件分岐(if文)・繰り返し文(while・for文)の使い方を学びます
+        条件分岐(if文)・繰り返し文(while・for文)の使い方を学びます
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-05)
 
