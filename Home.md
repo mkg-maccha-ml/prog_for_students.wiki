@@ -63,5 +63,11 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-05)
 
+    1. プログラミング力の強化
+
+        指定された条件を満たすプログラムを書くことで発想力・考える力を伸ばします
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-06
+
 
 
