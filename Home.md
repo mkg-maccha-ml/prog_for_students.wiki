@@ -30,7 +30,7 @@ Welcome to the prog_for_students wiki!
 2. Minecraft+pythonでプログラミングを学ぶ
     + Minecraftで楽しく学べる pythonプログラミング
 
-    上記書籍から掻い摘んで統合開発環境の動かし方を学んでいきます
+    上記書籍から掻い摘んで動かし方を学んでいきます
     1. Minecraft上でPythonを動かすための準備
 
        教えるときに使ったスライドを以下に載せておきます
@@ -68,6 +68,12 @@ Welcome to the prog_for_students wiki!
         指定された条件を満たすプログラムを書くことで発想力・考える力を伸ばします
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-06)
+
+    1. Minecraft上でPythonのプログラムを動かす準備
+
+        Minecraft上でPythonのプログラムを動かす方法を学びます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-07)
 
 
 
