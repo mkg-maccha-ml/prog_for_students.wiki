@@ -75,5 +75,11 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-07)
 
+    1.  プレイヤー位置情報の取得・変更 ブロックの設置と情報の取得
+
+         プレイヤーの位置情報を取得・変更する方法 ブロックの設置とブロック情報の取得方法を学びます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-08)
+
 
 
