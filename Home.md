@@ -79,6 +79,8 @@ Welcome to the prog_for_students wiki!
 
          プレイヤーの位置情報を取得・変更する方法 ブロックの設置とブロック情報の取得方法を学びます
 
+         ※(訂正)南と北の向きが逆です
+
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-08)
 
 
