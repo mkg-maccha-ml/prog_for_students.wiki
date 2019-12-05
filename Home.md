@@ -83,5 +83,11 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-08)
 
+    1.  プレイヤー位置情報の取得・変更 ブロックの設置と情報の取得
+
+         ピラミッド等を繰り返し文を使って作る方法を学びます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-09)
+
 
 
