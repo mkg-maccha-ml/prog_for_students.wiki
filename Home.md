@@ -83,11 +83,17 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-08)
 
-    1.  プレイヤー位置情報の取得・変更 ブロックの設置と情報の取得
+    1.  繰り返し文を使ったマインクラフトプログラム
 
          ピラミッド等を繰り返し文を使って作る方法を学びます
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-09)
+
+    1.  条件分岐を使ったマインクラフトプログラム
+
+         条件分岐を使ってマインクラフトの地形等を操作してみます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-10)
 
 
 
