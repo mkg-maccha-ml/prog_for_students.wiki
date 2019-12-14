@@ -12,6 +12,10 @@ Welcome to the prog_for_students wiki!
 
 ことが目的です．
 
+## 学習の流れ
+*Python+Minecraftでプログラミング自体を学ぶ
+*Mod制作に必要なJavaの知識を学ぶ
+*Java＋MinecraftでMod制作を学ぶ（先行して最初にMod制作環境のみ導入しています）
 ## 学習の履歴
 毎週の学習内容を以下に記します．
 
@@ -21,7 +25,7 @@ Welcome to the prog_for_students wiki!
 
     上記に従い制作環境を導入する(前提条件:Minecraft Java版導入済み)
 
-    #### 実行環境
+    #### Mod制作をする場合の実行環境
     + Windows 10 64bit
     + Minecraft ver 1.7.10
     + Forge 1.7.10-10.13.4.1558
