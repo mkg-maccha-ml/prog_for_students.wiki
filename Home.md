@@ -13,9 +13,9 @@ Welcome to the prog_for_students wiki!
 ことが目的です．
 
 ## 学習の流れ
-*Python+Minecraftでプログラミング自体を学ぶ
-*Mod制作に必要なJavaの知識を学ぶ
-*Java＋MinecraftでMod制作を学ぶ（先行して最初にMod制作環境のみ導入しています）
+* Python+Minecraftでプログラミング自体を学ぶ
+* Mod制作に必要なJavaの知識を学ぶ
+* Java＋MinecraftでMod制作を学ぶ（先行して最初にMod制作環境のみ導入しています）
 ## 学習の履歴
 毎週の学習内容を以下に記します．
 
