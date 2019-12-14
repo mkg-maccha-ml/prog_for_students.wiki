@@ -91,8 +91,10 @@ Welcome to the prog_for_students wiki!
 
     1.  条件分岐を使ったマインクラフトプログラム
 
-         条件分岐を使ってマインクラフトの地形等を操作してみます
-
+        条件分岐を使ってマインクラフトの地形等を操作してみます
+        
+        ※補足説明→三枚目②水ブロックを→水ブロックだけを
+        　　　　　 　　　③10x10→10x10x10(高さ10までの木を変更する)
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-10)
 
 
