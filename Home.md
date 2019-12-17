@@ -103,5 +103,11 @@ Welcome to the prog_for_students wiki!
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-10)
 
+    1.  関数とクラスを使ったプログラム
+
+         関数やクラスを使ってプログラムをまとめる方法を簡潔に学びます
+
+        [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-11)
+
 
 
