@@ -99,7 +99,7 @@ Welcome to the prog_for_students wiki!
         
         ※補足説明→三枚目②水ブロックを→水ブロックだけを
 
-        　　　　　 　　　 ③10x10→50x10x50(範囲を広げて高さ10までの木を変更する)
+        　　　　　 　　　③10x10→50x10x50(範囲を広げて高さ10までの木を変更する)
 
         [講義内容のスライド](https://www.slideshare.net/mokugyo_pkpk/programming-school-10)
 
